@@ -1,0 +1,107 @@
+.mountains-of-christmas-bold {
+  font-family: "Mountains of Christmas", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.dm-serif-text-regular-italic {
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.google-sans-code-regular {
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+.barriecito-regular {
+  font-family: "Barriecito", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+   margin:0;
+   font-family: "DM Serif Text", serif;
+   background: linear-gradient(120deg, #8A2BE2,	#000000);
+   color: #fff;
+   display:flex;                                                    
+   flex-direction: column;
+   align-items:center;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+}
+header img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+}
+
+header h1{
+    font-family: "Mountains of Christmas", serif;
+    margin: 15px 0 5px;
+    font-size: 26px;
+}
+
+main{
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+    max-width: 400px;
+}
+.card{
+    background: #4B0082;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s ease;
+    font-family: "DM Serif Text", serif;
+    border: 1px solid #fff;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card h2{
+    margin-bottom: 10px;
+}
+.card a{
+    display:inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #9932CC;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #F0F8FF;
+    font-size: 15px;
+    font-family: "Barriecito", system-ui;
+}
+.card .parag{
+    font-family: "Barriecito", system-ui;
+}
+.card raphokas{
+    width: 150px;
+    height: 150px;
+    border: 3px solid #A020F0;
+}
+.curso{
+    font-family: "Google Sans Code", monospace;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+.card img{
+    width: 250px;
+    height: 300px;
+    border: 3px solid #A020F0;
+}
+
+footer{
+    margin: 30px;
+    font-size: 14px;
+}
